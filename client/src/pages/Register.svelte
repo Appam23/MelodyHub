@@ -209,13 +209,7 @@
 
             <!-- Submit Button -->
 
-      <button
-        type="submit"
-        class="register-submit"
-        disabled={passwordError || isSubmitting}
-      >
-        {isSubmitting ? 'Creating Account...' : 'Create Account →'}
-      </button>
+      
 
       <!-- Registration Feedback -->
 
