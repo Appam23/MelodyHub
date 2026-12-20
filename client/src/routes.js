@@ -9,7 +9,9 @@ import NotFound from './pages/NotFound.svelte';
 import Dashboard from './pages/Dashboard.svelte';
 
 const routes = {
-  '/': Home,
+  '/': Login,
+  '/home': Home,
+
   '/courses': CoursesPage,
   '/courses/:slug': CourseDetails,
   '/about': About,

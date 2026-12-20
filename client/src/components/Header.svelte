@@ -53,7 +53,7 @@
     class:open={menuOpen}
     aria-label="Main navigation"
   >
-    <a href="#/" onclick={closeMenu}>Home</a>
+    <a href="#/home" onclick={closeMenu}>Home</a>
 
     <a href="#/courses" onclick={closeMenu}>Courses</a>
 
