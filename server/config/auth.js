@@ -16,8 +16,10 @@ export const auth = betterAuth({
   baseURL: process.env.BETTER_AUTH_URL,
 
   trustedOrigins: [
-    process.env.CLIENT_URL
-  ],
+    process.env.CLIENT_URL,
+    'http://localhost:5173',
+    'https://melody-hub-six.vercel.app'
+  ].filter(Boolean),
 
   emailAndPassword: {
     enabled: true,
