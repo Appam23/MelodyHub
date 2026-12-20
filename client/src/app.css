@@ -1,0 +1,61 @@
+:root {
+  /* MelodyHub color palette */
+  --color-background: #FFF8ED;
+  --color-coral: #FF6B6B;
+  --color-primary: #6C4CCF;
+  --color-yellow: #FFD166;
+  --color-mint: #2EC4B6;
+  --color-text: #30254F;
+  --color-white: #FFFFFF;
+
+  /* Typography */
+  font-family: 'Poppins', Arial, sans-serif;
+  color: var(--color-text);
+  background-color: var(--color-background);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+/* Reset default spacing */
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+#app {
+  width: 100%;
+  min-height: 100vh;
+}
+
+h1, h2, h3, h4, p {
+  margin: 0;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button, input, textarea, select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}

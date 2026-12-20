@@ -1,0 +1,404 @@
+/* ========================================
+   ABOUT HERO
+======================================== */
+
+.about-hero {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: center;
+  gap: clamp(30px, 5vw, 70px);
+  padding: 60px 5%;
+  text-align: left;
+
+  background: linear-gradient(
+    135deg,
+    #FFF8ED,
+    #EDE4FF,
+    #FFE1DB
+  );
+}
+
+.about-hero-content {
+  width: 100%;
+  max-width: 650px;
+}
+
+.about-label {
+  display: inline-block;
+  color: var(--color-primary);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+  margin-bottom: 16px;
+}
+
+.about-hero h1 {
+  font-size: clamp(36px, 5vw, 64px);
+  font-weight: 800;
+  line-height: 1.15;
+  color: var(--color-text);
+  margin-bottom: 24px;
+  text-shadow: none;
+}
+
+.about-hero p {
+  font-size: clamp(16px, 2vw, 20px);
+  line-height: 1.8;
+  color: var(--color-text);
+  margin: 0 0 24px;
+}
+
+.about-hero-image {
+  width: 100%;
+  border-radius: 24px;
+  overflow: hidden;
+  box-shadow: 0 12px 35px rgba(48, 37, 79, 0.18);
+}
+
+.about-hero-image img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+
+/* ========================================
+   WHO WE ARE
+======================================== */
+
+.about-intro {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 50px;
+  width: 90%;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: clamp(45px, 6vw, 80px) 0;
+}
+
+.about-image {
+  position: relative;
+  background: #EDE4FF;
+  border: 6px solid var(--color-white);
+  border-radius: 24px;
+  overflow: hidden;
+  box-shadow: 0 12px 35px rgba(48, 37, 79, 0.15);
+}
+
+.about-image img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  object-position: center;
+}
+
+.about-content {
+  width: 100%;
+  max-width: 950px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.about-content h2 {
+  font-size: clamp(28px, 3.5vw, 44px);
+  font-weight: 800;
+  line-height: 1.2;
+  letter-spacing: -0.8px;
+  color: var(--color-text);
+  margin-bottom: 24px;
+}
+
+.about-content p {
+  font-size: clamp(16px, 1.5vw, 18px);
+  line-height: 1.8;
+  color: var(--color-text);
+  margin-bottom: 18px;
+}
+
+
+/* ========================================
+   ABOUT BUTTON
+======================================== */
+
+.about-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+
+  padding: 14px 28px;
+  margin-top: 12px;
+
+  background: var(--color-primary);
+  color: var(--color-white);
+  border: 2px solid transparent;
+  border-radius: 30px;
+
+  font-size: 16px;
+  font-weight: 600;
+
+  box-shadow: 0 6px 18px rgba(108, 76, 207, 0.25);
+
+  transition:
+    background 0.3s ease,
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.about-btn:hover {
+  background: var(--color-text);
+  transform: translateY(-3px);
+  box-shadow: 0 10px 24px rgba(48, 37, 79, 0.2);
+}
+
+.about-btn:focus-visible {
+  outline: 3px solid var(--color-primary);
+  outline-offset: 5px;
+}
+
+
+/* ========================================
+   MISSION & VISION
+======================================== */
+
+.about-purpose {
+  width: 100%;
+  padding: 0;
+  background: transparent;
+}
+
+.purpose-heading {
+  text-align: center;
+  max-width: 800px;
+  margin: 0 auto 30px;
+}
+
+.purpose-heading h2 {
+  font-size: clamp(28px, 4vw, 44px);
+  font-weight: 800;
+  line-height: 1.2;
+  color: var(--color-text);
+  margin-bottom: 16px;
+}
+
+.purpose-heading p {
+  font-size: clamp(16px, 2vw, 18px);
+  color: var(--color-text);
+  line-height: 1.7;
+}
+
+.purpose-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: stretch;
+  gap: 30px;
+  width: 100%;
+}
+
+.purpose-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+
+  padding: clamp(25px, 4vw, 40px);
+  height: 100%;
+
+  border: 1px solid rgba(48, 37, 79, 0.08);
+  border-radius: 24px;
+
+  box-shadow: 0 8px 25px rgba(48, 37, 79, 0.1);
+
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.purpose-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 14px 30px rgba(48, 37, 79, 0.15);
+}
+
+.mission-card {
+  background: linear-gradient(
+    135deg,
+    #FFF1ED,
+    #FFE1DB
+  );
+
+  border-top: 5px solid var(--color-coral);
+}
+
+.vision-card {
+  background: linear-gradient(
+    135deg,
+    #EFFCF9,
+    #D6F5EF
+  );
+
+  border-top: 5px solid var(--color-mint);
+}
+
+.purpose-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 80px;
+  height: 80px;
+
+  background: var(--color-white);
+  border-radius: 20px;
+  font-size: 38px;
+  margin-bottom: 24px;
+
+  box-shadow: 0 5px 15px rgba(48, 37, 79, 0.08);
+}
+
+.purpose-card h3 {
+  font-size: clamp(24px, 3vw, 30px);
+  font-weight: 800;
+  color: var(--color-text);
+  margin-bottom: 16px;
+}
+
+.purpose-card p {
+  font-size: clamp(16px, 1.5vw, 18px);
+  line-height: 1.8;
+  color: var(--color-text);
+}
+
+
+/* ========================================
+   TABLET
+======================================== */
+
+@media (max-width: 980px) {
+
+  .about-hero {
+    grid-template-columns: 1fr;
+    gap: 30px;
+    padding: 45px 5%;
+    text-align: center;
+  }
+
+  .about-hero-content {
+    max-width: 750px;
+    margin: 0 auto;
+  }
+
+  .about-hero-image {
+    max-width: 700px;
+    margin: 0 auto;
+  }
+
+  .about-intro {
+    gap: 35px;
+  }
+
+  .about-image {
+    width: 100%;
+    max-width: 650px;
+    margin: 0 auto;
+  }
+
+  .about-content {
+    max-width: 750px;
+  }
+}
+
+
+/* ========================================
+   MOBILE
+======================================== */
+
+@media (max-width: 767px) {
+
+  .about-hero {
+    gap: 25px;
+    padding: 30px 5%;
+  }
+
+  /* Move hero image above the text */
+
+  .about-hero-image {
+    order: -1;
+    max-width: 100%;
+    border-radius: 18px;
+  }
+
+  .about-hero-content {
+    max-width: 100%;
+  }
+
+  .about-hero h1 {
+    font-size: clamp(30px, 8vw, 40px);
+  }
+
+  .about-hero p {
+    font-size: 16px;
+    line-height: 1.7;
+  }
+
+  .about-intro {
+    padding: 40px 0;
+  }
+
+  .about-image {
+    border-width: 4px;
+    border-radius: 18px;
+  }
+
+  .about-content h2 {
+    margin-bottom: 18px;
+  }
+
+  .about-btn {
+    padding: 12px 22px;
+    font-size: 15px;
+  }
+
+  .purpose-heading {
+    margin-bottom: 28px;
+  }
+
+  .purpose-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .purpose-card {
+    padding: 28px 22px;
+    border-radius: 18px;
+  }
+
+  .purpose-icon {
+    width: 65px;
+    height: 65px;
+    font-size: 30px;
+    margin-bottom: 18px;
+  }
+}
+
+
+/* ========================================
+   ACCESSIBILITY
+======================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .about-btn,
+  .purpose-card {
+    transition: none;
+  }
+
+  .about-btn:hover,
+  .purpose-card:hover {
+    transform: none;
+  }
+}

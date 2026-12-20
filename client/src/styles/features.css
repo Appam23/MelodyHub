@@ -1,0 +1,133 @@
+/* Features section */
+
+.features-section {
+  padding: 80px 5%;
+  background: #EDE9FE;
+}
+
+/* Section heading */
+
+.features-section .section-heading {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.features-section .section-label {
+  display: inline-block;
+  color: var(--color-primary);
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 12px;
+}
+
+.features-section h2 {
+  font-size: clamp(30px, 4vw, 44px);
+  font-weight: 800;
+  color: var(--color-text);
+  margin-bottom: 15px;
+}
+
+.features-section .section-heading p {
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+/* Feature grid */
+
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 24px;
+}
+
+/* Feature cards */
+
+.feature-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  background: var(--color-white);
+  padding: 35px 24px;
+  border-radius: 20px;
+  box-shadow: 0 8px 24px rgba(48, 37, 79, 0.08);
+  transition: transform 0.3s ease, 
+              box-shadow 0.3s ease;
+}
+
+.feature-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 28px rgba(48, 37, 79, 0.15);
+}
+
+/* Feature icons */
+
+.feature-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 80px;
+  height: 80px;
+  border-radius: 20px;
+  font-size: 38px;
+  margin-bottom: 24px;
+}
+
+/* Feature text */
+
+.feature-card h3 {
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--color-text);
+  margin-bottom: 15px;
+}
+
+.feature-card p {
+  font-size: 16px;
+  line-height: 1.7;
+  color: var(--color-text);
+}
+
+/* Tablet */
+
+@media (max-width: 1024px) {
+  .features-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+  }
+
+  .features-section {
+    padding: 60px 5%;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+  .features-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .features-section {
+    padding: 50px 5%;
+  }
+
+  .feature-card {
+    padding: 25px 20px;
+  }
+
+  .feature-icon {
+    width: 65px;
+    height: 65px;
+    font-size: 30px;
+  }
+
+  .feature-card h3 {
+    font-size: 20px;
+  }
+
+  .features-section .section-heading p {
+    font-size: 16px;
+  }
+}
