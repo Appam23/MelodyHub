@@ -57,6 +57,12 @@ The API connects to MongoDB before it starts listening.
 
 ### 2. Start the frontend
 
+Create `client/.env.local` with the local API URL:
+
+```dotenv
+VITE_API_URL=http://localhost:3000
+```
+
 In another terminal:
 
 ```sh
@@ -65,7 +71,7 @@ npm install
 npm run dev
 ```
 
-Open the local URL printed by Vite (normally `http://localhost:5173`). The frontend currently connects to the API at `http://localhost:3000`.
+Open the local URL printed by Vite (normally `http://localhost:5173`). The `VITE_API_URL` value is used by authentication and contact-form requests.
 
 ## Production build
 
@@ -75,6 +81,8 @@ Build and preview the frontend from the `client` directory:
 npm run build
 npm run preview
 ```
+
+For a Render Static Site, set `VITE_API_URL` to the deployed backend URL in the service's environment variables, then redeploy.
 
 ## Main routes
 
